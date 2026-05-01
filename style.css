@@ -1,0 +1,146 @@
+/* GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: white;
+    min-height: 100vh;
+    background-attachment: fixed;
+
+    background:
+        linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)),
+        url("bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* DASHBOARD */
+.dashboard {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* NAVIGATION 🔥 */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.nav button {
+    background: #0ea5e9;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.nav button:hover {
+    background: #0284c7;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: rgba(30, 41, 59, 0.9);
+    padding: 15px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+}
+
+/* INPUT BOX */
+.addBox {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input,
+select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    background: #22c55e;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* LIST */
+#list {
+    padding: 0;
+}
+
+#list li {
+    list-style: none;
+    background: rgba(30, 41, 59, 0.9);
+    margin: 10px auto;
+    padding: 15px;
+    width: 90%;
+    border-radius: 12px;
+}
+
+/* SCHEDULE DISPLAY */
+#scheduleDisplay {
+    background: rgba(30, 41, 59, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* SECTION ANIMATION 🔥 */
+#reminderSection,
+#scheduleBox {
+    transition: all 0.3s ease;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    .stats {
+        flex-direction: column;
+    }
+
+    input,
+    select {
+        width: 100%;
+    }
+
+    .addBox {
+        flex-direction: column;
+    }
+
+    .nav {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= AUTH ================= -->
+    <div id="authBox">
+
+        <!-- LOGIN -->
+        <div id="loginBox">
+            <h2>Login</h2>
+
+            <input id="loginPhone" placeholder="Phone Number">
+
+            <button onclick="login()">Login</button>
+
+            <p onclick="showRegister()" style="cursor:pointer;">
+                New user? Register
+            </p>
+        </div>
+
+        <!-- REGISTER -->
+        <div id="registerBox" style="display:none;">
+            <h2>Register</h2>
+
+            <input id="regName" placeholder="Name">
+            <input id="regPhone" placeholder="Phone">
+
+            <button onclick="sendOTP()">Send OTP</button>
+
+            <!-- OTP -->
+            <div id="otpBox" style="display:none;">
+                <input id="regOTP" placeholder="Enter OTP">
+                <button onclick="verifyOTP()">Verify</button>
+            </div>
+
+            <p onclick="showLogin()" style="cursor:pointer;">
+                Already user? Login
+            </p>
+        </div>
+
+    </div>
+
+    <!-- ================= DASHBOARD ================= -->
+    <div class="dashboard" style="display:none;">
+
+        <h2>💊 MediMate</h2>
+        <button onclick="logout()">Logout</button>
+
+        <!-- NAV -->
+        <div class="nav">
+            <button onclick="showReminders()">💊 Reminders</button>
+            <button onclick="showSchedule()">📅 Schedule</button>
+        </div>
+
+        <!-- ================= REMINDER ================= -->
+        <div id="reminderSection">
+
+            <h3>Medicine Reminder</h3>
+
+            <input id="medName" placeholder="Medicine Name">
+            <input id="tabletCount" type="number" placeholder="No. of Tablets">
+
+            <input id="medTime" type="datetime-local">
+
+            <!-- ✅ FIXED POSITION -->
+            <select id="repeatType">
+                <option value="once">Once</option>
+                <option value="daily">Daily</option>
+            </select>
+
+            <button onclick="addReminder()">➕ Add</button>
+
+            <ul id="list"></ul>
+
+        </div>
+
+        <!-- ================= SCHEDULE ================= -->
+        <div id="scheduleBox" style="display:none;">
+
+            <h3>📅 Daily Schedule</h3>
+
+            <!-- WATER -->
+            <input id="water" type="number" placeholder="Water (Litres)">
+            <input id="water" type="time"> <br>
+
+            <!-- WATER -->
+            <input id="water" type="number" placeholder="Water (Litres)">
+            <input id="water" type="time"> <br>
+
+
+            <!-- BREAKFAST -->
+            <input id="breakfast" placeholder="Breakfast">
+            <input id="breakfastTime" type="time"> <br>
+
+            <!-- WATER -->
+            <input id="water" type="number" placeholder="Water (Litres)">
+            <input id="water" type="time"> <br>
+
+            <!-- JUICE -->
+            <input id="juice" placeholder="Juice">
+            <input id="juiceTime" type="time"> <br>
+
+            <!-- WATER -->
+            <input id="water" type="number" placeholder="Water (Litres)">
+            <input id="water" type="time"> <br>
+
+            <!-- LUNCH -->
+            <input id="lunch" placeholder="Lunch">
+            <input id="lunchTime" type="time"> <br>
+
+            <!-- WATER -->
+            <input id="water" type="number" placeholder="Water (Litres)">
+            <input id="water" type="time"> <br>
+
+            <!-- SNACKS -->
+            <input id="snacks" placeholder="Snacks">
+            <input id="snacksTime" type="time"> <br>
+
+            <!-- WATER -->
+            <input id="water" type="number" placeholder="Water (Litres)">
+            <input id="water" type="time"> <br>
+
+
+            <!-- DINNER -->
+            <input id="dinner" placeholder="Dinner">
+            <input id="dinnerTime" type="time"> <br>
+
+
+            <!-- WATER -->
+            <input id="water" type="number" placeholder="Water (Litres)">
+            <input id="water" type="time"> <br>
+
+            <button onclick="saveSchedule()">💾 Save Schedule</button>
+
+            <div id="scheduleDisplay" style="margin-top:15px;"></div> <br>
+
+        </div>
+
+    </div>
+
+    <!-- ================= AUDIO ================= -->
+    <audio id="alarm" src="alarm.mp3"></audio>
+
+    <!-- ================= SCRIPT ================= -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
